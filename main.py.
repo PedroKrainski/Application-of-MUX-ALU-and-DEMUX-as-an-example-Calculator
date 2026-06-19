@@ -1,0 +1,21 @@
+N1 = float(input("Enter the first number: "))  
+
+Op = str(input("Enter the operation (+, -, *, /): "))  
+
+N2 = float(input("Enter the second number: "))  
+
+
+if Op == "+":
+    Result = N1 + N2
+elif Op == "-":
+    Result = N1 - N2
+elif Op == "*": 
+    Result = N1 * N2
+elif Op == "/":
+    Result = N1 / N2
+else:
+    print("Invalid option!")
+    Result = None
+
+if Result is not None:
+    print(f"\n{N1:g} {Op} {N2:g} = {Result:g}")
